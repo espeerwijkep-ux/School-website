@@ -1,0 +1,352 @@
+/* Reset van standaard browserinstellingen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Algemene opmaak van de pagina */
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* Navigatiebalk */
+nav {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    background: #013135;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    margin-left: 0px;
+}
+
+
+nav h2 {
+    color: #0764dd;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+nav h2 a {
+    transition: transform 0.3s ease;
+}
+
+nav h2 a:hover {
+    transform: scale(1.12);
+}
+
+/* Navigatielijst */
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+        margin-left: auto;
+}
+
+nav ul li a {
+    color: #e2e8f0;
+    text-decoration: none;
+    transition: 0.3s ease;
+    padding-bottom: 5px;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+    transform: scale(1.12);
+}
+
+/* Actieve link (wordt via JavaScript toegevoegd) */
+nav ul li a.active {
+    color: #38bdf8;
+    border-bottom: 2px solid #38bdf8;
+}
+
+.hidden-section {
+    display: none;
+}
+
+/* Header / introductie */
+header.header-photo-bg {
+    position: relative;
+    overflow: hidden;
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.header-bg {
+    position: absolute;
+    inset: 0;
+    background: url("Images/Foto.jpeg") center center/cover transparent;
+    z-index: 0;
+    opacity: 1;
+    transition: opacity 0.35s ease;
+}
+
+
+/* When a section is shown, hide the header photo (keep header layout) */
+header.header-photo-bg.no-bg .header-bg {
+    opacity: 0;
+}
+
+header.header-photo-bg.no-bg::before {
+    background: rgba(15, 23, 42, 0);
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 80px 20px;
+    max-width: 900px;
+    color: #ffffff;
+    opacity: 1;
+    transition: opacity 0.35s ease;
+}
+
+
+.header-content h1 {
+    font-size: clamp(2.3rem, 4vw, 4.5rem);
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.header-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #e2e8f0;
+}
+
+.header-content button:hover {
+    background: #0258f7;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    header.header-video-bg {
+        min-height: 520px;
+    }
+
+    .header-content {
+        padding: 60px 16px;
+    }
+
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+/* Knop */
+button {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Algemene secties */
+section {
+    padding: 70px 20px;
+    max-width: 1000px;
+    margin-top: 0px;
+    animation: fadeIn 1s ease-in;
+}
+
+section h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* Lijsten */
+section ul {
+    background: #111827;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Homepage small gallery */
+.home-gallery {
+    margin-top: 48px;
+}
+.home-gallery h3 {
+    color: #e2e8f0;
+    margin-bottom: 12px;
+}
+
+.home-gallery img.home-thumb {
+    width: 160px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+.home-gallery img.home-thumb:hover {
+    transform: scale(1.04);
+}
+
+/* Remove default focus outline but keep an accessible focus-visible ring */
+.home-gallery a,
+.home-gallery img.home-thumb {
+    outline: none;
+    border: none;
+}
+
+.home-gallery a:focus,
+.home-gallery img.home-thumb:focus {
+    outline: none;
+}
+
+.home-gallery a:focus-visible,
+.home-gallery img.home-thumb:focus-visible {
+    box-shadow: 0 0 0 4px rgba(56,189,248,0.22);
+    border-radius: 8px;
+}
+
+@media (max-width: 700px) {
+    .home-gallery .gallery-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .home-gallery img.home-thumb { width: 90%; height: auto; }
+}
+
+/* Grid positioning: left on top-left, middle below left, right below middle */
+.g-layout { grid-column: 1fr 1fr 1fr ; gap: 20px; }
+.g-left { justify-self: left; }
+
+/* Lightbox */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+.lightbox.show {
+    display: flex;
+}
+.lightbox img {
+    max-width: 92%;
+    max-height: 92%;
+    border-radius: 8px;
+}
+.lightbox .close-btn {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    border: none;
+    font-size: 26px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Contact links */
+#contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* Fade-in animatie */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive ontwerp voor mobiele apparaten */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .gallery-container img {
+        width: 90%;
+    }
+}
+
+/* Footer contact bar */
+.site-footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(2,6,23,0.95);
+    color: #e2e8f0;
+    border-top: 1px solid rgba(255,255,255,0.04);
+    padding: 12px 20px;
+    z-index: 2000;
+    transform: translateY(100%);
+    transition: transform 0.35s ease;
+}
+.site-footer .footer-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.site-footer .contact-item {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+.site-footer a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+.site-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 600px) {
+    .site-footer .footer-inner { flex-direction: column; gap: 8px; }
+}
+
+/* When scrolled to bottom, reveal footer */
+.site-footer.show {
+    transform: translateY(0);
+}

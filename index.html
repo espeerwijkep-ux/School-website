@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esli Peerwijk Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigatiebalk -->
+    <nav>
+        <a href="Images/initials.png" target="_blank"><img src="Images/initials.png" class="icon" width="60" height="40"></a>
+        <h2><a href="#home" onclick="showHome(event)">Esli Peerwijk </h2></a>
+        <ul>
+            <li><a href="#about" onclick="showSection(event, 'about')">About</a></li>
+            <li><a href="#jobs" onclick="showSection(event, 'jobs')">Jobs</a></li>
+            <li><a href="#study" onclick="showSection(event, 'study')">Study</a></li>
+            <li><a href="#hobbies" onclick="showSection(event, 'hobbies')">Hobbies</a></li>
+            <li><a href="#contact" onclick="showSection(event, 'contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header -->
+    <header class="header-photo-bg">
+        <div class="header-bg"></div>
+        <div class="header-content">
+            <h1>Semaja</h1>
+            <p>
+                I'm a model,
+                Student,
+                Daughter
+            </p>
+            <button onclick="showSection(event, 'about')">View More</button>
+           
+            <div class="home-gallery">
+                <h3>Gallery</h3>
+                <div class="gallery-container grid-layout"></div>
+                    <figure class="home grid-item left">
+                        <a href="Images/Foto 2.jpeg" target="_blank"><img src="Images/Foto 2.jpeg"  class="home-thumb" width="160" height="110"></a>
+                        </figure>
+                    <figure class="left grid-item">
+                        <a href="Images/Foto.jpeg" target="_blank"><img src="Images/Foto.jpeg" class="home-thumb" width="160" height="110"></a>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact -->
+    <section id="contact" class="hidden-section">
+        <h2>Contact Us</h2>
+        <p>Feel free to reach out to me through the following contact details:</p>
+        <p>
+         <div class="contact-item"><strong>Email:</strong> <a href="mailto:espeerwijk.ep@gmail.com" target="_blank">espeerwijk.ep@gmail.com</a></div>
+            <div class="contact-item"><strong>Phone:</strong> <a href="tel:+597 8765491" target="_blank"><img src="Images/phone.png" alt="Phone" class="social-icon" width="25" height="25"></a></div>
+            Official Website
+            <div class="contact-item"><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1CQ22ko9v3/" target="_blank"><img src="Images/facebook.png" alt="Facebook" class="social-icon" width="25" height="25"></a></div>
+            <div class="contact-item"><strong>TikTok:</strong> <a href="https://www.tiktok.com/@eslipeerwijk" target="_blank"><img src="Images/tiktok.png" alt="TikTok" class="social-icon" width="25" height="25"></a></div>
+            <div class="contact-item"><strong>Instagram:</strong> <a href="https://www.instagram.com/its_that_maja?igsh=dGhpcDhmZng2Mnlm" target="_blank"><img src="Images/instagram.png" alt="Instagram" class="social-icon" width="25" height="25"></a></div>
+        </p>
+    </section>
+
+    <!-- About Esli -->
+    <section id="about" class="hidden-section">
+          <h2>Profiel</h2>
+        <section class="section profile">
+      <p><strong>Naam:</strong> Peerwijk</p>
+      <p><strong>Voornamen:</strong> Esli Semaja</p>
+      <p><strong>Geboortedatum:</strong> 3-3-2004</p>
+      <p><strong>Geboorteplaats:</strong> Paramaribo</p>
+      <p><strong>Nationaliteit:</strong> Surinamer</p>
+    </section>
+
+    <!-- Jobs -->
+    <section id="jobs" class="hidden-section">
+        <section class="section">
+      <h2>Jobs</h2>
+      <ul>
+          <strong>Telesur</strong><br>
+          3 juni – 26 juli 2024<br>
+          Twee maanden stage gelopen.<br>
+          Geleerd: Klantenafhandeling en oplossingsgericht werken
+        <br>
+        <br>
+          <strong>Da Vinci</strong><br>
+          27 maart 2023 – 21 oktober 2025<br>
+          Werkzaam als vloermedewerker.<br>
+          Werkzaamheden: Klanten assisteren en merchandisen
+        <br>
+        <br>
+          <strong>Tropical Trade Industrie</strong><br>
+          21 oktober 2025 – 20 januari 2026<br>
+          Productie medewerker<br>
+          21 januari 2026 – heden<br>
+          Stock & planning operator<br>
+          Werkzaamheden: Stockbeheer en planning
+      </ul>
+    </section>
+        
+
+    <!-- Study -->
+     <div class="content-container">
+    <section id="study" class="hidden-section">
+         <section class="section">
+<h2>Study</h2>
+      <ul>
+          <strong>IMEAO-1</strong><br>
+          Augustus 2020 – 14 augustus 2024<br>
+          Studierichting: Assistant Marketing Manager
+    <br>
+<br>
+
+          <strong>Mulo-A</strong><br>
+          2016 – 2020
+    <br>
+<br> 
+      <strong>Unasat</strong><br>
+      Studierichting: Bedrijfskundige Informatica<br>
+          oktober 2025 – heden
+      </ul>
+    </section>
+
+     <section class="section">
+      <h2>Cursussen</h2>
+      <ul>
+          <strong>Innovation Program for Problem Solvers</strong><br>
+          25 april – 14 juni 2022
+        <br>
+        <br>
+          <strong>Inleiding tot Online Marketing</strong><br>
+          Oktober – november 2021<br>
+          Geleerd: Wat online marketing is, marketingvaardigheden, klantrelaties opbouwen en groepsdiscussies.
+        <br>
+        <br>
+          <strong>Youth Ambassadors Program (YAP)</strong><br>
+          26 juli – augustus 2021<br>
+          Ervaringsgericht programma gericht op culturele communicatie, maatschappelijke betrokkenheid, jeugdactivisme en actuele mondiale problemen.
+           <a href="https://sr.usembassy.gov/youth-ambassadors-program/" target="_blank">Youth Ambassadors Program</a>
+      </ul>
+    </section>
+        
+  
+</div>
+
+    <!-- Hobbies -->
+    <section id="hobbies" class="hidden-section">
+        <h2>Hobbies</h2> 
+        <br>
+       <ul>
+        <li>Lezen</li>
+        <li>Schrijven</li>
+        <li>Tekenen</li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="contact-item"><strong>Email:</strong> <a href="mailto:espeerwijk.ep@gmail.com">espeerwijk.ep@gmail.com</a></div>
+            <div class="contact-item"><strong>Phone:</strong> <a href="tel:+597 8765491">+597 8765491</a></div>
+            <div class="contact-item"><strong>Location:</strong> Paramaribo, Suriname</div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
